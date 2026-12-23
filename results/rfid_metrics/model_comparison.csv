@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1_score,status
+KNN,0.9967,1.0,0.9933,0.9967,SUCCESS
+SVM,1.0,1.0,1.0,1.0,SUCCESS
+Decision Tree,1.0,1.0,1.0,1.0,SUCCESS
+Random Forest,1.0,1.0,1.0,1.0,SUCCESS
+XGBoost,1.0,1.0,1.0,1.0,SUCCESS
